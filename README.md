@@ -51,15 +51,7 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Design Specifications
 
-| Parameter | Value |
-|---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
+<img width="1280" height="856" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (14)" src="https://github.com/user-attachments/assets/9741d425-c931-43f9-b321-658c774175bf" />
 
 ---
 
@@ -122,13 +114,7 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = 2.4GHz  
-
-Return loss = -20dB
-
-VSWR = 1.22
-
-Gain = 2.15DBI
+<img width="1280" height="826" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (15)" src="https://github.com/user-attachments/assets/a00316f0-577c-4a1e-a650-2c7a22ea733d" />
 
 ## Conclusion
 
